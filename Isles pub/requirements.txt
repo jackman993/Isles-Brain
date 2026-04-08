@@ -1,0 +1,6 @@
+# Gradio ≥4.44 以支援 gr.Timer（連續播放切片）
+gradio>=4.44.0,<6
+nibabel>=5.0.0
+numpy>=1.24.0
+pillow>=10.0.0
+scipy>=1.11.0
